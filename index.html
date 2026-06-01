@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Ocen</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <h1>Kalkulator ocen</h1>
+    <div class="przedmioty">
+        <div id="p1-box">
+            <p>zaawansowane aplikacje webowe: </p>
+            <input type="number" id="p1">
+        </div>
+        <div id="p2-box">
+            <p>wychowanie fizyczne: </p>
+            <input type="number" id="p2">
+        </div>
+        <div id="p3-box">
+            <p>testowanie i dokumentowanie aplikacji: </p>
+            <input type="number" id="p3">
+        </div>
+        <div id="p4-box">
+            <p>programowanie obiektowe: </p>
+            <input type="number" id="p4">
+        </div>
+        <div id="p5-box">
+            <p>programowanie aplikacji mobilnych: </p>
+            <input type="number" id="p5">
+        </div>
+        <div id="p6-box">
+            <p>praktyka zawodowa: </p>
+            <input type="number" id="p6">
+        </div>
+        <div id="p7-box">
+            <p>pracownia zaawansowanych aplikacji webowych: </p>
+            <input type="number" id="p7">
+        </div>
+        <div id="p8-box">
+            <p>pracownia testowania i dokumentowania aplikacji: </p>
+            <input type="number" id="p8">
+        </div>
+        <div id="p9-box">
+            <p>pracownia programowania obiektowego: </p>
+            <input type="number" id="p9">
+        </div>
+        <div id="p10-box">
+            <p>pracownia programowania aplikacji mobilnych: </p>
+            <input type="number" id="p10">
+        </div>
+        <div id="p11-box">
+            <p>matematyka: </p>
+            <input type="number" id="p11">
+        </div>
+        <div id="p12-box">
+            <p>Język włoski: </p>
+            <input type="number" id="p12">
+        </div>
+        <div id="p13-box">
+            <p>język polski: </p>
+            <input type="number" id="p13">
+        </div>
+        <div id="p14-box">
+            <p>język angielski zawodowy: </p>
+            <input type="number" id="p14">
+        </div>
+        <div id="p15-box">
+            <p>język angielski: </p>
+            <input type="number" id="p15">
+        </div>
+        <div id="p16-box">
+            <p>historia: </p>
+            <input type="number" id="p16">
+        </div>
+        <div id="p17-box">
+            <p>geografia: </p>
+            <input type="number" id="p17">
+        </div>
+        <div id="p18-box">
+            <p>fizyka: </p>
+            <input type="number" id="p18">
+        </div>
+        <div id="p19-box">
+            <p>chemia: </p>
+            <input type="number" id="p19">
+        </div>
+        <div id="p20-box">
+            <p>biologia </p>
+            <input type="number" id="p20">
+        </div>
+    </div>
+    <button id="oblicz">Oblicz</button>
+
+    <dialog id="resultDialog">
+        <div class="dialog-content">
+            <h2>Twoja średnia</h2>
+            <div class="srednia-value" id="sredniaValue">0.00</div>
+            <p>Obliczono średnią z przedmiotów</p>
+            <div class="dialog-buttons">
+                <button class="btn-close" onclick="document.getElementById('resultDialog').close()">Zamknij</button>
+                <button class="btn-reset" onclick="resetForm()">Resetuj</button>
+            </div>
+        </div>
+    </dialog>
+
+    <script src="index.js"></script>
+</body>
+</html>
